@@ -36,3 +36,4 @@ header { border-bottom:1px solid var(--border-color); box-shadow:0 4px 18px rgba
 .footer-col h4 { color:var(--gold); }
 footer { border-top-color:var(--gold); }
 a:focus-visible,button:focus-visible { outline:3px solid var(--gold); outline-offset:2px; }
+
