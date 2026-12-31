@@ -38,3 +38,10 @@ footer { border-top-color:var(--gold); }
 a:focus-visible,button:focus-visible { outline:3px solid var(--gold); outline-offset:2px; }
 
 
+
+/* Announcement cards */
+.announcement-card { background:var(--card-bg); border:1px solid var(--border-color); border-left:4px solid var(--gold); }
+.announcement-card:hover { box-shadow:0 10px 30px rgba(5,10,40,.15); }
+.announcement-card .date { color:var(--gold); text-shadow:none; }
+.announcement-card h3 { color:var(--text-main); text-shadow:none; }
+.announcement-card p { color:var(--text-muted); text-shadow:none; }
